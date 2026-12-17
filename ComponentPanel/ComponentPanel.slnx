@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ComponentPanel.CMode/ComponentPanel.Omron.CMode.csproj" Id="22a104a6-d118-4e0e-993a-0f07e1312875" />
+  <Project Path="ComponentPanel.Fins/ComponentPanel.Omron.Fins.csproj" Id="1a1f3a70-6ba5-4c79-ae12-d89691b1467b" />
+</Solution>
